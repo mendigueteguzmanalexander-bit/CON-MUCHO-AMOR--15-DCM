@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carta para María</title>
+  <style>
+    :root{
+      --bg:#fff6f8;
+      --card:#ffffff;
+      --accent:#e84393;
+      --text:#2b2b2b;
+      --muted:#6c6c6c;
+    }
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, #fff6f8 0%, #ffeef7 100%);
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .container{
+      max-width:760px;
+      width:100%;
+      background:var(--card);
+      border-radius:16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      padding:28px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    /* corazones en background */
+    .heart {
+      position:absolute;
+      width:20px;
+      height:20px;
+      background:var(--accent);
+      transform:rotate(45deg);
+      border-radius:3px;
+      opacity:0.9;
+      animation: float 6s infinite ease-in-out;
+      box-shadow: 0 6px 16px rgba(232,67,147,0.18);
+    }
+    .heart::before,
+    .heart::after{
+      content:"";
+      position:absolute;
+      width:20px;
+      height:20px;
+      background:var(--accent);
+      border-radius:50%;
+      top:-10px;
+      left:0;
+    }
+    .heart::after{
+      left:10px;
+      top:0;
+    }
+    @keyframes float{
+      0%{ transform: translateY(0) rotate(45deg) scale(0.9); opacity:0.9;}
+      50%{ transform: translateY(-30px) rotate(45deg) scale(1.05); opacity:1;}
+      100%{ transform: translateY(0) rotate(45deg) scale(0.95); opacity:0.9;}
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      margin-bottom:16px;
+    }
+    .avatar {
+      width:72px;
+      height:72px;
+      border-radius:12px;
+      background:linear-gradient(135deg,#ffd1e6,#ffeff7);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:var(--accent);
+      font-size:28px;
+      box-shadow: 0 6px 18px rgba(232,67,147,0.09);
+    }
+
+    h1{
+      margin:0;
+      font-size:22px;
+      letter-spacing:0.2px;
+    }
+    p.date{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .letter{
+      margin-top:12px;
+      line-height:1.6;
+      font-size:16px;
+      color:var(--text);
+    }
+
+    .highlight{
+      color:var(--accent);
+      font-weight:700;
+    }
+
+    footer{
+      margin-top:22px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+    }
+
+    .signature{
+      font-family: "Segoe Script", "Brush Script MT", cursive;
+      font-size:20px;
+      color:var(--accent);
+    }
+
+    .controls{
+      display:flex;
+      gap:8px;
+    }
+
+    button{
+      background:transparent;
+      border:1px solid rgba(43,43,43,0.08);
+      padding:8px 12px;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:14px;
+    }
+
+    button.primary{
+      background:var(--accent);
+      color:white;
+      border:none;
+      box-shadow: 0 6px 20px rgba(232,67,147,0.18);
+    }
+
+    /* responsive */
+    @media (max-width:480px){
+      .container{ padding:18px; }
+      .avatar{ width:56px; height:56px; font-size:20px; }
+      h1{ font-size:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="article" aria-label="Carta de amor para María">
+    <!-- decorativo: varios corazones -->
+    <div class="heart" style="left:6%; top:10%; animation-duration:5s;"></div>
+    <div class="heart" style="left:88%; top:22%; animation-duration:7s;"></div>
+    <div class="heart" style="left:50%; top:0%; animation-duration:6s;"></div>
+    <div class="heart" style="left:12%; top:70%; animation-duration:8s;"></div>
+    <div class="heart" style="left:78%; top:78%; animation-duration:5.5s;"></div>
+
+    <header>
+      <div class="avatar" aria-hidden="true">M</div>
+      <div>
+        <h1>Para <span class="highlight">María</span>, con todo mi cariño</h1>
+        <p class="date">29 de octubre de 2025</p>
+      </div>
+    </header>
+
+    <div class="letter">
+      <p>Mi querida <strong>María</strong>,</p>
+
+      <p>
+        Desde que apareciste en mi vida, cada día tiene un brillo distinto. Tu risa es la música que alegra mis mañanas y tu mirada es la calma después de cualquier tormenta. Contigo aprendí que las cosas pequeñas —un mensaje, una mirada cómplice, un abrazo— pueden ser lo más grande que existe.
+      </p>
+
+      <p>
+        Quiero que sepas que en cada detalle te llevo presente: en mis planes, en mis sueños y en las cosas simples del día a día. Te admiro por tu ternura, por tu fuerza y por la manera en que haces que todo sea más hermoso. Eres mi compañera, mi confidente y mi motivo para sonreír sin razón.
+      </p>
+
+      <p>
+        No prometo perfección, pero sí prometo sinceridad, lealtad y todo el esfuerzo para hacerte feliz. Si alguna vez dudas, recuerda que mi corazón te elige una y otra vez, sin condiciones.
+      </p>
+
+      <p>
+        Gracias por ser quien eres, por tus detalles y por cada momento compartido. Espero que este pequeño escrito te recuerde lo mucho que significas para mí y lo agradecido que estoy por tenerte.
+      </p>
+
+      <p>Con todo mi amor,</p>
+      <p class="signature">[Tu nombre aquí]</p>
+    </div>
+
+    <footer>
+      <div class="controls">
+        <button onclick="document.querySelector('.container').classList.toggle('zoom')">Animar</button>
+        <button class="primary" onclick="window.print()">Imprimir carta</button>
+      </div>
+      <div style="color:var(--muted); font-size:13px;">Hecho con ♥ para María</div>
+    </footer>
+  </div>
+
+  <script>
+    // pequeño efecto: al presionar "Animar" añadimos un pulso
+    (function(){
+      const btn = document.querySelector('button');
+      btn.addEventListener('click', ()=> {
+        const c = document.querySelector('.container');
+        c.animate([
+          { transform: 'scale(1)', boxShadow: '0 10px 30px rgba(0,0,0,0.08)' },
+          { transform: 'scale(1.02)', boxShadow: '0 18px 40px rgba(0,0,0,0.12)' },
+          { transform: 'scale(1)', boxShadow: '0 10px 30px rgba(0,0,0,0.08)' }
+        ], {
+          duration: 550,
+          easing: 'ease-in-out'
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
